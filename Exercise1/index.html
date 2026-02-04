@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!--html structure-->
+    <h3>JavaScript Exercise 1</h3>
+
+    <div class="calculator">
+      <input type="text" id="display" readonly />
+
+      <div class="symbol">
+        <div>
+          <button class="btn number" data-value="1">1</button>
+          <button class="btn number" data-value="2">2</button>
+          <button class="btn operator" data-value="+">+</button>
+        </div>
+
+        <div>
+          <button id="equals">=</button>
+          <button id="clear">C</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- js -->
+    <script src="common.js"></script>
+  </body>
+</html>

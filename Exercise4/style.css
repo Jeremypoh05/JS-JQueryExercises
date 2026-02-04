@@ -1,0 +1,64 @@
+/* Center the swiper on the page */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0;
+}
+
+.swiper {
+    width: 240px;
+    height: 320px;
+}
+
+.swiper-slide {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 18px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+    width: 240px;
+    height: 320px;
+}
+
+/* Different background colours for each slide */
+.swiper-slide:nth-child(1) {
+    background-color: #8b0000;
+}
+
+.swiper-slide:nth-child(2) {
+    background-color: #ff0000;
+}
+
+.swiper-slide:nth-child(3) {
+    background-color: #007acc;
+}
+
+.swiper-slide:nth-child(4) {
+    background-color: #c4d6b0;
+}
+
+.swiper-slide:nth-child(5) {
+    background-color: #ff8c00;
+}
+
+.swiper-slide:nth-child(6) {
+    background-color: #4b0082;
+}
+
+.swiper-slide:nth-child(7) {
+    background-color: #008080;
+}
+
+.swiper-slide:nth-child(8) {
+    background-color: #808080;
+}
+
+
+.swiper-slide:nth-child(9) {
+    background-color: #000000;
+}

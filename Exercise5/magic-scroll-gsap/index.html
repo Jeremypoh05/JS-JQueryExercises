@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>Scroll Moon Animation</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+  <!-- ScrollMagic -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/ScrollMagic.min.js"></script>
+
+  <!-- ScrollMagic GSAP Plugin -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/plugins/animation.gsap.min.js"></script>
+
+  <!-- ScrollMagic Debug Indicators -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/plugins/debug.addIndicators.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Spacer -->
+  <section class="spacer"></section>
+
+  <!-- Scene -->
+  <section id="scene">
+
+    <!-- Moon (1 object, 2 states) -->
+    <div class="moon">
+      <img class="moon-full" src="/Exercise5/moon-full.png" alt="Full Moon" />
+      <img class="moon-crescent" src="/Exercise5/moon-crescent.png" alt="Crescent Moon" />
+    </div>
+
+    <!-- Cloud moving left -->
+    <div class="cloud cloud-left">
+      <img src="/Exercise5/cloud.png" alt="Cloud Left" />
+    </div>
+
+    <!-- Cloud moving right -->
+    <div class="cloud cloud-right">
+      <img src="/Exercise5/cloud.png" alt="Cloud Right" />
+    </div>
+
+  </section>
+
+  <!-- Spacer -->
+  <section class="spacer"></section>
+
+  <!-- JS -->
+  <script src="common.js"></script>
+</body>
+
+</html>

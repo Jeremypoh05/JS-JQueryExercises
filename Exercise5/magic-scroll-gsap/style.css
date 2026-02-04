@@ -1,0 +1,67 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: black;
+    /* REQUIRED */
+    height: 300vh;
+    /* enable scrolling */
+    overflow-x: hidden;
+}
+
+/* Spacer before & after animation */
+.spacer {
+    height: 100vh;
+}
+
+/* Scene */
+#scene {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+}
+
+/* Moon */
+.moon {
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.moon img {
+    position: absolute;
+    width: 120px;
+    top: 0;
+    left: 0;
+}
+
+.moon-crescent {
+    opacity: 0;
+    /* hidden initially */
+}
+
+/* Clouds */
+.cloud {
+    position: absolute;
+    top: 300px;
+}
+
+.cloud img {
+    width: 220px;
+}
+
+/* Left cloud starts off-screen left */
+.cloud-left {
+    left: -300px;
+}
+
+/* Right cloud starts off-screen right */
+.cloud-right {
+    right: -300px;
+}
